@@ -14,3 +14,15 @@ Contiene el documento **`Practica05.pdf`**, donde se presentan las respuestas a 
 
 ## Ejecución
 Para la ejecución de los programas, se debe contar con Java 21 LTS.
+
+## Comandos 
+Para compilar las clases del ejercicio 2 usamos 
+```bash
+javac -d . MultiWriterFifoReadWriteLock.java
+javac -d . TestMultiWriterFifo.java
+```
+
+Y para ejecutar el test 
+```bash
+java unam.fc.concurrent.p5monitores.TestMultiWriterFifo
+```
